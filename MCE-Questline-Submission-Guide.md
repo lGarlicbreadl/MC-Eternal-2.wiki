@@ -5,7 +5,7 @@ MC Eternal 2\config\ftbquests\quests\chapters\[Your_Questline].snbt
 Then go to the MCE Github [https://github.com/adam9899/MC-Eternal-2]
 
 Create a new fork
-<img width="1853" height="850" alt="1" src="https://github.com/user-attachments/assets/31bcedb0-dde3-44df-9acf-da9dd27e779b" />
+<img width="925" height="425" alt="1" src="https://github.com/user-attachments/assets/31bcedb0-dde3-44df-9acf-da9dd27e779b" />
 
 It should look something like this [Refer to Image 2]. This is your `main` branch, an replica of the `MCE repository` where you can upload and modify files, and then file Pull Requests.
 <img width="1850" height="888" alt="2" src="https://github.com/user-attachments/assets/165bb0ab-6f61-4600-802a-55119c0e8c56" />
